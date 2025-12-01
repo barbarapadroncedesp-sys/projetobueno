@@ -1,0 +1,96 @@
+
+
+:root{
+    background-color: #0f0b12;
+    print-color-adjust: #1a1420;
+    ascent-override: #e0719b;
+    font-family: 'ChettaVissto.tf' sans-serif;
+}
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle at top left, rgba(126, 243, 197,0.1) trasnparente);
+    font-variant: var(background);
+    color: #fff;
+}
+
+.game{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+h1{
+    color: var(ascent-override);
+    font-weight: 600;
+}
+
+.stats{
+    font-size: 18px;
+    color: var(margin);
+}
+
+.board{
+    display: grid;
+    grid-template-columns: repeat(4, 80px);
+    gap: 10px;
+}
+
+.card{
+    width: 80px;
+    height: 100%;
+    transition: transform 0.5s;
+    transform-style: preserve-3d;
+}
+
+.inner{
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 05s;
+    transform-style: preserve-3d;
+}
+
+.flipped .ineer{
+    transform: rotateY('180deg');
+}
+
+.front, .back{
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    border-radius: 10px;
+    backface-visibility: hidden;
+}
+
+.back{
+    background: var(ascent-override);
+}
+
+.front{
+    background: var(ascent-override);
+    transform: rotateY('180deg');
+    color: #210014;
+}
+
+button{
+    background: var(ascent-override);
+    border: none;
+    color: #210014;
+    padding: 8px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
